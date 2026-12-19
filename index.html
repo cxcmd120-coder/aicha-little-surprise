@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080608">
+    <meta name="description" content="A small, thoughtful surprise for Aicha.">
+    <title>For Aicha — a little surprise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__glow ambient__glow--one"></div>
+      <div class="ambient__glow ambient__glow--two"></div>
+      <div class="petal-field" id="petal-field"></div>
+    </div>
+
+    <div class="intro" id="intro" aria-label="Opening screen">
+      <div class="intro__grain" aria-hidden="true"></div>
+      <div class="intro__content">
+        <p class="eyebrow intro__eyebrow">A small thing, just for you</p>
+        <h1 class="intro__title">For Someone<br><em>Special...</em></h1>
+        <div class="intro__rose rose-art" aria-hidden="true">
+          <svg viewBox="0 0 180 190" role="presentation">
+            <defs>
+              <radialGradient id="rosePetal" cx="48%" cy="35%" r="70%">
+                <stop offset="0" stop-color="#f1788e"/>
+                <stop offset=".48" stop-color="#c52d50"/>
+                <stop offset="1" stop-color="#451322"/>
+              </radialGradient>
+              <linearGradient id="roseStem" x1="0" x2="1">
+                <stop stop-color="#33513a"/>
+                <stop offset="1" stop-color="#152a20"/>
+              </linearGradient>
+            </defs>
+            <path d="M92 88c-1 35 1 62-4 92" fill="none" stroke="url(#roseStem)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M88 143c-19-14-31-9-40 1 19 5 29 6 40-1Zm4 15c18-15 29-12 40-2-15 7-28 9-40 2Z" fill="#284532"/>
+            <g fill="url(#rosePetal)" stroke="#dd536e" stroke-opacity=".4" stroke-width="1">
+              <path d="M91 96C66 89 56 73 66 57c10-15 28-14 37 2 16-19 35-10 34 8-1 17-22 26-46 29Z"/>
+              <path d="M91 91C65 79 65 54 82 48c12-4 21 5 22 17 10-19 27-16 29-3 3 16-19 29-42 29Z"/>
+              <path d="M92 86c-15-10-12-26 0-28 9-2 14 6 12 16 7-12 19-8 17 2-2 11-16 15-29 10Z"/>
+              <path d="M70 74C48 70 46 55 58 47c12-8 25 0 27 16-5 5-10 9-15 11Zm39-11c1-18 17-25 27-15 10 11 2 24-12 29-5-5-10-9-15-14Z"/>
+            </g>
+            <circle cx="92" cy="73" r="5" fill="#f3a0a9"/>
+          </svg>
+        </div>
+        <p class="intro__recipient">Aicha <span>♡</span></p>
+        <button class="button button--primary intro__button" id="open-surprise" type="button">
+          Open Your Little Surprise <span aria-hidden="true">↗</span>
+        </button>
+        <p class="intro__footnote">Best opened somewhere quiet</p>
+      </div>
+      <span class="intro__index" aria-hidden="true">01 / 04</span>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <a class="wordmark" href="#home" aria-label="A little something for Aicha">a little <span>♡</span></a>
+      <a class="header-link" href="#letter">A note for you <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A little something</p>
+          <h2 id="hero-title">Hey,<br><em>Aicha.</em></h2>
+          <p class="hero__subtitle">Sometimes, a few words deserve<br class="desktop-break"> their own little space.</p>
+          <a class="text-link" href="#letter">Take a little look <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero__art reveal" aria-hidden="true">
+          <div class="hero__halo"></div>
+          <div class="hero__rose rose-art">
+            <svg viewBox="0 0 180 190" role="presentation">
+              <path class="stem" d="M92 88c-1 35 1 62-4 92"/>
+              <path class="leaf" d="M88 143c-19-14-31-9-40 1 19 5 29 6 40-1Zm4 15c18-15 29-12 40-2-15 7-28 9-40 2Z"/>
+              <g class="rose-head">
+                <path d="M91 96C66 89 56 73 66 57c10-15 28-14 37 2 16-19 35-10 34 8-1 17-22 26-46 29Z"/>
+                <path d="M91 91C65 79 65 54 82 48c12-4 21 5 22 17 10-19 27-16 29-3 3 16-19 29-42 29Z"/>
+                <path d="M92 86c-15-10-12-26 0-28 9-2 14 6 12 16 7-12 19-8 17 2-2 11-16 15-29 10Z"/>
+                <path d="M70 74C48 70 46 55 58 47c12-8 25 0 27 16-5 5-10 9-15 11Zm39-11c1-18 17-25 27-15 10 11 2 24-12 29-5-5-10-9-15-14Z"/>
+              </g>
+              <circle cx="92" cy="73" r="5" class="rose-center"/>
+            </svg>
+          </div>
+          <span class="hero__spark hero__spark--one">✳</span>
+          <span class="hero__spark hero__spark--two">·</span>
+          <span class="hero__caption">a note from Waleed</span>
+        </div>
+        <span class="section-number">01 <i>—</i> 04</span>
+      </section>
+
+      <section class="letter section-shell" id="letter" aria-labelledby="letter-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A few honest words</p>
+          <h2 id="letter-title">The <em>letter.</em></h2>
+        </div>
+        <article class="letter-card reveal">
+          <span class="letter-card__seal" aria-hidden="true">♡</span>
+          <div class="letter-card__meta">
+            <span>JUST FOR YOU</span><span>✦</span><span>WITH CARE</span>
+          </div>
+          <p class="letter__text" id="letter-text" aria-label="A letter from Waleed">
+            <span class="letter__typed" id="typed-letter"></span><span class="typing-caret" id="typing-caret" aria-hidden="true"></span>
+          </p>
+          <button class="letter__read" id="read-letter" type="button">Read the whole note <span aria-hidden="true">↘</span></button>
+          <span class="letter-card__corner letter-card__corner--tl" aria-hidden="true"></span>
+          <span class="letter-card__corner letter-card__corner--br" aria-hidden="true"></span>
+        </article>
+        <div class="letter__aside reveal"><span>♡</span><p>No rush.<br>Take your time.</p></div>
+        <span class="section-number">02 <i>—</i> 04</span>
+      </section>
+
+      <section class="music section-shell" id="music" aria-labelledby="music-title">
+        <div class="music__copy reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A song for the moment</p>
+          <h2 id="music-title">A little<br><em>soundtrack.</em></h2>
+          <p class="music__description">If you'd like, let this one play while you read.<br>It's entirely up to you.</p>
+          <a class="music__source" href="https://www.deezer.com/track/2358595515" target="_blank" rel="noopener noreferrer">
+            Listen on Deezer <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="player reveal" aria-label="Music player">
+          <div class="player__cover-wrap">
+            <img class="player__cover" src="https://cdn-images.dzcdn.net/images/cover/9dcedf846de052f26de17a9b87ebab81/500x500-000000-80-0-0.jpg" alt="Nes d Lil by Aujiss album artwork" loading="lazy">
+            <div class="player__disc" aria-hidden="true"><span>♡</span></div>
+            <div class="player__cover-shade" aria-hidden="true"></div>
+            <p class="player__cover-label">A LITTLE<br><em>something</em></p>
+          </div>
+          <div class="player__details">
+            <div>
+              <p class="player__kicker">A song you might like</p>
+              <h3>Nes d Lil</h3>
+              <p class="player__artist">Aujiss <span>·</span> 30-second preview</p>
+            </div>
+            <div class="player__equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="player__timeline">
+            <input id="track-progress" type="range" min="0" max="30" value="0" aria-label="Track progress">
+            <div class="player__times"><span id="current-time">0:00</span><span>0:30</span></div>
+          </div>
+          <div class="player__controls">
+            <span class="player__optional">ONLY IF YOU LIKE</span>
+            <button class="play-button" id="play-track" type="button" aria-label="Play song" aria-pressed="false">
+              <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8a1 1 0 0 1 1.5-.86l9.1 5.2a1 1 0 0 1 0 1.72l-9.1 5.2A1 1 0 0 1 8 16.2V5.8Z"/></svg>
+              <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+            </button>
+            <span class="player__status" id="player-status" aria-live="polite">A 30-second preview · Deezer</span>
+          </div>
+          <audio id="track-audio" preload="none" aria-label="Nes d Lil by Aujiss"></audio>
+          <span class="player__bottom-note">Sound is optional, always.</span>
+        </div>
+        <span class="section-number">03 <i>—</i> 04</span>
+      </section>
+
+      <section class="instagram section-shell" aria-labelledby="instagram-title">
+        <div class="instagram__ornament" aria-hidden="true">✳</div>
+        <div class="instagram__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A little more of me</p>
+          <h2 id="instagram-title">Find me <em>here.</em></h2>
+          <p>If you'd like to say hi, you know where to find me.</p>
+          <a class="button button--outline" href="https://www.instagram.com/piroox_1/" target="_blank" rel="noopener noreferrer">
+            Visit Instagram <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="instagram__handle reveal" aria-hidden="true"><span>✦</span> @ayoche._.59 <span>✦</span></div>
+        <span class="section-number">A SMALL HELLO</span>
+      </section>
+
+      <footer class="ending section-shell" aria-labelledby="ending-title">
+        <div class="ending__content reveal">
+          <div class="ending__rose rose-art" aria-hidden="true">
+            <svg viewBox="0 0 180 190" role="presentation">
+              <path class="stem" d="M92 88c-1 35 1 62-4 92"/>
+              <path class="leaf" d="M88 143c-19-14-31-9-40 1 19 5 29 6 40-1Zm4 15c18-15 29-12 40-2-15 7-28 9-40 2Z"/>
+              <g class="rose-head">
+                <path d="M91 96C66 89 56 73 66 57c10-15 28-14 37 2 16-19 35-10 34 8-1 17-22 26-46 29Z"/>
+                <path d="M91 91C65 79 65 54 82 48c12-4 21 5 22 17 10-19 27-16 29-3 3 16-19 29-42 29Z"/>
+                <path d="M92 86c-15-10-12-26 0-28 9-2 14 6 12 16 7-12 19-8 17 2-2 11-16 15-29 10Z"/>
+                <path d="M70 74C48 70 46 55 58 47c12-8 25 0 27 16-5 5-10 9-15 11Zm39-11c1-18 17-25 27-15 10 11 2 24-12 29-5-5-10-9-15-14Z"/>
+              </g>
+              <circle cx="92" cy="73" r="5" class="rose-center"/>
+            </svg>
+          </div>
+          <p class="eyebrow"><span class="eyebrow__line"></span> And that's all</p>
+          <h2 id="ending-title">That's all I wanted<br>to <em>say.</em></h2>
+          <p class="ending__message">Whatever you think, I hope this little surprise made you smile.</p>
+          <p class="ending__signature">Made with care by Waleed <span>♡</span></p>
+        </div>
+        <div class="ending__bottom"><a href="#home">Back to the beginning ↑</a><span>WITH NO EXPECTATIONS, JUST A LITTLE HONESTY</span></div>
+      </footer>
+    </main>
+  </body>
+</html>
